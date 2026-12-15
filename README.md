@@ -218,4 +218,4 @@ This project is currently intended for educational and portfolio purposes.
 ![Landing Page](screenshot/frontpage.png)
 
 ### Login
-![Login](screenshot/login (2).png)
+![Login](screenshot/login.png)
