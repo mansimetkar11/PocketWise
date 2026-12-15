@@ -196,6 +196,12 @@ This project is currently intended for educational and portfolio purposes.
 
 ## 📸 Screenshots
 
+### Landing Page                         
+![Landing Page](screenshot/frontpage.png)
+
+### Login                     
+![Login](screenshot/login.png)
+
 ### Dashboard
 ![Dashboard](screenshot/dashboard.png)
 
@@ -214,8 +220,7 @@ This project is currently intended for educational and portfolio purposes.
 ### Reports
 ![Reports](screenshot/report.png)
 
-### Landing Page
-![Landing Page](screenshot/frontpage.png)
 
-### Login
-![Login](screenshot/login.png)
+
+
+
