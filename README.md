@@ -192,3 +192,30 @@ Computer Engineering Student
 ## 📄 License
 
 This project is currently intended for educational and portfolio purposes.
+
+
+## 📸 Screenshots
+
+### Dashboard
+![Dashboard](screenshot/dashboard.png)
+
+### Accounts
+![Accounts](screenshot/accounts.png)
+
+### Transactions
+![Transactions](screenshot/transaction.png)
+
+### Budgets
+![Budgets](screenshot/budgets.png)
+
+### Savings Goals
+![Savings Goals](screenshot/saving-goals.png)
+
+### Reports
+![Reports](screenshot/report.png)
+
+### Landing Page
+![Landing Page](screenshot/frontpage.png)
+
+### Login
+![Login](screenshot/login (2).png)
