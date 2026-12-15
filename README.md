@@ -208,9 +208,6 @@ This project is currently intended for educational and portfolio purposes.
 ### Accounts
 ![Accounts](screenshot/accounts.png)
 
-### Transactions
-![Transactions](screenshot/transaction.png)
-
 ### Budgets
 ![Budgets](screenshot/budgets.png)
 
