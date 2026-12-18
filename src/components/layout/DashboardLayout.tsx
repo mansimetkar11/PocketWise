@@ -20,7 +20,7 @@ import { useAuth } from '@/context/AuthContext';
 
 const navItems = [
   { to: '/dashboard', label: 'Dashboard', icon: LayoutDashboard },
-  { to: '/dashboard/transactions', label: 'Transactions', icon: ArrowLeftRight },
+  { to: '/dashboard/transactions', label: 'Transactions', icon: ArrowLeftRight, ready: true },
   { to: '/dashboard/accounts', label: 'Accounts', icon: Landmark, ready: true },
   { to: '/dashboard/budgets', label: 'Budgets', icon: Target, ready: true },
   { to: '/dashboard/goals', label: 'Goals', icon: PiggyBank, ready: true },
