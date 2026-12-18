@@ -4,6 +4,11 @@ PocketWise is a full-stack personal finance management application designed to h
 
 Built with React, TypeScript, and Supabase, PocketWise provides a responsive and interactive financial dashboard with real-time database integration.
 
+## 🚀 Live Demo
+
+[Visit PocketWise](https://pocket-wise-lilac.vercel.app)
+
+
 ## ✨ Features
 
 ### Dashboard
